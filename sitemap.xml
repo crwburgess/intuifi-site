@@ -4,55 +4,55 @@
 
   <url>
        <loc>https://intuifi.io/</loc>
-       <lastmod>2026-07-22T17:20:49+00:00</lastmod>
+       <lastmod>2026-11-29T00:00:00+00:00</lastmod>
        <changefreq>daily</changefreq>
        <priority>1.0000</priority>
   </url>
   <url>
        <loc>https://intuifi.io/sample-report</loc>
-       <lastmod>2026-07-22T17:20:49+00:00</lastmod>
+       <lastmod>2026-09-29T00:00:00+00:00</lastmod>
        <changefreq>daily</changefreq>
        <priority>0.8000</priority>
   </url>
   <url>
        <loc>https://intuifi.io/blogs</loc>
-       <lastmod>2026-09-16T00:00:00+00:00</lastmod>
+       <lastmod>2026-09-17T00:00:00+00:00</lastmod>
        <changefreq>weekly</changefreq>
        <priority>0.7000</priority>
   </url>
   <url>
        <loc>https://intuifi.io/blogs/28-interviews-were-just-the-start</loc>
-       <lastmod>2026-09-16T00:00:00+00:00</lastmod>
+       <lastmod>2026-09-28T00:00:00+00:00</lastmod>
        <changefreq>monthly</changefreq>
        <priority>0.6000</priority>
   </url>
   <url>
        <loc>https://intuifi.io/blogs/why-i-stopped-telling-people-what-data-to-use</loc>
-       <lastmod>2026-09-16T00:00:00+00:00</lastmod>
+       <lastmod>2026-09-17T00:00:00+00:00</lastmod>
        <changefreq>monthly</changefreq>
        <priority>0.6000</priority>
   </url>
   <url>
        <loc>https://intuifi.io/blogs/what-i-got-wrong-about-leadership-reporting</loc>
-       <lastmod>2026-09-16T00:00:00+00:00</lastmod>
+       <lastmod>2026-09-17T00:00:00+00:00</lastmod>
        <changefreq>monthly</changefreq>
        <priority>0.6000</priority>
   </url>
   <url>
        <loc>https://intuifi.io/blogs/what-i-got-wrong-about-executive-visibility</loc>
-       <lastmod>2026-09-16T00:00:00+00:00</lastmod>
+       <lastmod>2026-09-17T00:00:00+00:00</lastmod>
        <changefreq>monthly</changefreq>
        <priority>0.6000</priority>
   </url>
   <url>
        <loc>https://intuifi.io/register</loc>
-       <lastmod>2026-10-20T00:00:00+00:00</lastmod>
+       <lastmod>2026-11-23T00:00:00+00:00</lastmod>
        <changefreq>monthly</changefreq>
        <priority>0.6000</priority>
   </url>
   <url>
        <loc>https://intuifi.io/details</loc>
-       <lastmod>2026-11-23T00:00:00+00:00</lastmod>
+       <lastmod>2026-11-29T00:00:00+00:00</lastmod>
        <changefreq>weekly</changefreq>
        <priority>0.8000</priority>
   </url>
