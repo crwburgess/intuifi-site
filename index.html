@@ -550,6 +550,7 @@ html{scroll-padding-top:var(--hh)}
 .try-titlerow{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px}
 .ww-badge{display:inline-flex;align-items:center;height:28px;padding:0 12px;border-radius:999px;background:var(--teal-light);color:var(--brand);font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
 .try-intro{margin:0;font-size:18px;line-height:1.6;color:var(--ink-mid)}
+.try-more{color:var(--brand);font-weight:700;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
 .try-card{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);background:#fff;border:1px solid var(--line);border-radius:24px;overflow:hidden;box-shadow:0 12px 30px rgba(15,46,42,.06)}
 .try-steps{padding:40px 44px;display:flex;flex-direction:column}
 .tstep{display:flex;flex-direction:column;gap:16px}
@@ -970,7 +971,7 @@ html{scroll-padding-top:var(--hh)}
   <div class="wrap try">
     <div class="try-head" id="early-access">
       <div class="try-titlerow"><h2 class="h2">Try Intuifi free</h2><span class="ww-badge">Works with Claude</span></div>
-      <p class="try-intro">Paste the prompt into a new Claude chat and it takes you through four steps. It shows what it found in the tools you've connected or files you attach, and asks what the report is for. It checks the themes with you before counting anything. It weighs each one by who raises it and what's already being done. Then it writes the report, with every finding linked to its evidence.</p>
+      <p class="try-intro">The free snapshot starts by asking about your business, then works through your tickets, notes and backlog with you step by step, so you can follow the reasoning and shape the report. <a class="try-more" href="/details#questions" data-goatcounter-click="questions-from-try" data-goatcounter-title="See the four questions (Try it free)">See the four questions it asks you</a></p>
     </div>
 
     <div class="try-card">
@@ -979,7 +980,7 @@ html{scroll-padding-top:var(--hh)}
           <div class="tstep-h"><span class="tnum">Step 1</span><h3>Copy the prompt</h3></div>
           <div class="tstep-b">
             <div class="pv-actions">
-              <button type="button" class="pill-btn pill-btn--teal copy-main" id="copy-btn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"></rect><path d="M5 15V5a2 2 0 0 1 2-2h10"></path></svg><span>Copy</span></button>
+              <button type="button" class="pill-btn pill-btn--teal copy-main" id="copy-btn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"></rect><path d="M5 15V5a2 2 0 0 1 2-2h10"></path></svg><span>Copy prompt</span></button>
               <button type="button" class="pv-toggle" id="pv-toggle" aria-expanded="false" aria-controls="prompt-box">See the full prompt</button>
             </div>
             <div class="pv" id="pv"><pre class="pv-pre" id="prompt-box" tabindex="0" aria-label="The Intuifi prompt">Loading the prompt…</pre></div>
@@ -1278,9 +1279,9 @@ if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitAll);
       var btn = this, label = btn.querySelector('span'), t = prompts[current];
       if (!t) return;
       copyText(t).then(function(){
-        btn.classList.add('is-copied'); label.textContent = 'Copied'; el('copy-status').textContent = 'Prompt copied';
+        btn.classList.add('is-copied'); label.textContent = 'Copied'; el('copy-status').textContent = 'Copied. Paste it into Claude to start.';
         clearTimeout(copyTimer);
-        copyTimer = setTimeout(function(){ btn.classList.remove('is-copied'); label.textContent = 'Copy'; el('copy-status').textContent = ''; }, 2000);
+        copyTimer = setTimeout(function(){ btn.classList.remove('is-copied'); label.textContent = 'Copy prompt'; el('copy-status').textContent = ''; }, 2000);
       }).catch(function(){
         el('pv').classList.add('is-open');
         var r = document.createRange(); r.selectNodeContents(box);

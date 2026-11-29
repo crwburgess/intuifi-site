@@ -420,6 +420,12 @@ html{scroll-padding-top:var(--hh)}
 
 
 /* ============ HOW IT WORKS ============ */
+.qs{background:var(--bg-grey);padding:112px 0}
+.qs-list{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.qs-item{display:flex;gap:16px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px}
+.qs-num{flex:none;height:40px;min-width:52px;border-radius:999px;background:#e1f3f0;color:#12635c;font-size:17px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.qs-q{margin:6px 0 10px;font-size:20px;font-weight:700;line-height:1.35;color:var(--ink)}
+@media (max-width:760px){.qs{padding:72px 0}.qs-list{grid-template-columns:1fr}.qs-item{padding:22px}.qs-q{font-size:18px}}
 .hiw{background:#fff;padding:112px 0}
 .hiw .wrap{display:flex;flex-direction:column;gap:56px}
 .hiw-head{display:flex;flex-direction:column;gap:16px}
@@ -769,6 +775,21 @@ html{scroll-padding-top:var(--hh)}
     <p class="eyebrow">In more detail</p>
     <h1>How Intuifi works, and what it changes for each team.</h1>
     <p class="lede">How the free snapshot works, what the full report adds, what changes for Product, Founders, Delivery and Leadership, and answers to the questions people ask. Easy to forward if you need to make the case to a colleague.</p>
+  </div>
+</section>
+<!-- ============ THE FOUR QUESTIONS ============ -->
+<section class="qs" id="questions">
+  <div class="wrap">
+    <div class="hiw-head">
+      <h2 class="h2">The four questions it asks you</h2>
+      <p class="hiw-intro">The snapshot works like a conversation. Before it does anything big, it asks you, so the report is about the right things. Stop whenever you have what you need, and pick up later where you left off.</p>
+    </div>
+    <ol class="qs-list">
+        <li class="qs-item"><span class="qs-num" aria-hidden="true">1</span><div><h3 class="qs-q">&ldquo;Which of your tools should I read, and what do you want the report to help you decide?&rdquo;</h3><p class="body">It looks through what you&rsquo;ve connected first, so the question comes with suggestions to click.</p></div></li>
+        <li class="qs-item"><span class="qs-num" aria-hidden="true">2</span><div><h3 class="qs-q">&ldquo;Do these themes look right to you?&rdquo;</h3><p class="body">It shows you what keeps coming up across your teams before counting anything, so you can merge, split or rename them.</p></div></li>
+        <li class="qs-item"><span class="qs-num" aria-hidden="true">3</span><div><h3 class="qs-q">&ldquo;These look like the biggest issues. Shall I write up the full report?&rdquo;</h3><p class="body">By now it has counted each theme by team and account, and checked what&rsquo;s already being worked on.</p></div></li>
+        <li class="qs-item"><span class="qs-num" aria-hidden="true">4</span><div><h3 class="qs-q">&ldquo;What would you like next: a summary for leadership, slides, or a closer look at one theme?&rdquo;</h3><p class="body">Your report is ready, with every finding linked to its evidence.</p></div></li>
+    </ol>
   </div>
 </section>
 <!-- ============ HOW IT WORKS ============ -->
