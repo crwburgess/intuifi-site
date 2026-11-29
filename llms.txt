@@ -1,0 +1,35 @@
+# Intuifi
+
+> Intuifi reads a company's support tickets, sales notes, feedback and backlog together and produces a snapshot of what keeps coming up, how big each thing is, who it affects and what's already being done about it, with every finding linked to its evidence. It's for scaling companies that have split into departments and find the whole picture harder to see. The snapshot is a free prompt that runs inside the user's own Claude account.
+
+Intuifi is built and run by Chris Burgess, a product leader based in Ireland. It's independent and not affiliated with Anthropic, OpenAI or Microsoft.
+
+Key facts:
+
+- The free snapshot is a copy and paste prompt. It runs in Claude today. Versions for ChatGPT and Microsoft 365 Copilot will follow once they've passed testing.
+- It reads whatever the assistant can reach: connected tools such as Google Drive, Gmail, Slack, Jira or Notion, or exports from Zendesk, Intercom, Salesforce, HubSpot or a spreadsheet.
+- It asks the user to confirm the sources and themes before counting anything. Counts are calculated with code, not estimated, and every finding links to the original item.
+- Data stays in the user's own assistant account and nothing is sent to Intuifi. Names, email addresses and phone numbers are removed from excerpts.
+- A few months of tickets, or a CRM export covering active accounts, is usually enough to see real patterns. Tickets don't need tagging first.
+- It's less useful if everyone in a company already sees everything, or if a dedicated product operations team already does this work.
+- Intuifi is looking for design partners. Chris runs the full report on a few months of a company's exports at no charge, in return for feedback, and returns it within a couple of days.
+- The next version adds memory, showing what's new, growing or fading between reports, and runs on a schedule with alerts. It will be a paid product. Pricing isn't set yet.
+- Customer proof point: Katy Parkhill, Head of Engineering at Kobai, said work that had taken almost six weeks across a backlog of over 400 tickets was done in five minutes, with themes that closely matched her own analysis.
+
+## Main pages
+
+- [Homepage](https://intuifi.io/): what Intuifi does, who it's for, the free snapshot and common questions about analysing customer feedback, support tickets and backlogs
+- [How Intuifi works](https://intuifi.io/details): the snapshot step by step, what changes for Product, Founders, Delivery and Leadership, the full prompt and the full FAQ on cost, data handling and accuracy
+- [Become a design partner](https://intuifi.io/register): get the full report on your own data at no charge and help shape the version with memory
+
+## Blog
+
+- [28 Interviews Were Just the Start](https://intuifi.io/blogs/28-interviews-were-just-the-start): how Intuifi grew from interviews about scattered customer feedback
+- [Why I Stopped Telling People What Data to Use](https://intuifi.io/blogs/why-i-stopped-telling-people-what-data-to-use): the value showed up working with one very messy source
+- [What I Got Wrong About Leadership Reporting](https://intuifi.io/blogs/what-i-got-wrong-about-leadership-reporting): reporting is an ongoing conversation built on shared evidence, not a straight line to the CEO
+- [What I Got Wrong About Executive Visibility](https://intuifi.io/blogs/what-i-got-wrong-about-executive-visibility): what a CEO actually needs to see
+
+## Optional
+
+- [Book a 30-minute call with Chris](https://calendly.com/crwburgess/intuifi)
+- [Chris Burgess](https://crwburgess.com/): Chris's fractional product leadership work
