@@ -754,6 +754,8 @@ html{scroll-padding-top:var(--hh)}
 .more-cta .more-links{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px}
 .more-cta a.more-call{color:#fff;font-size:16px}
 .more-cta .more-status{min-height:1.4em;margin:-6px 0 0;font-size:15px;color:#d4e8e4}
+.more-cta .more-toggle{color:#fff}
+.more-cta .more-pv{width:100%}
 .more-cta .more-status:empty{min-height:0;margin:-18px 0 0}
 .more-cta .more-links .pill-btn{height:56px;padding:0 28px;font-size:17px}
 @media(max-width:640px){.more-cta .more-links{flex-direction:column;align-items:stretch;width:100%}.more-cta .more-links .pill-btn{width:100%}}
@@ -1377,7 +1379,7 @@ html{scroll-padding-top:var(--hh)}
 </section>
 
 <!-- ============ DETAILS CTA ============ -->
-<section class="more-cta">
+<section class="more-cta" id="prompt">
   <div class="wrap">
     <h2>Try it on your own data</h2>
     <p>Copy the prompt, then paste it into Claude. It runs inside your own Claude account, using only what you've connected, and nothing is sent to Intuifi.</p>
@@ -1386,6 +1388,8 @@ html{scroll-padding-top:var(--hh)}
       <a class="pill-btn pill-btn--ghost" href="https://claude.ai/new" target="_blank" rel="noopener" data-goatcounter-click="open-claude-details" data-goatcounter-title="Open Claude (details page)">Open Claude<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
     </div>
     <p class="more-status" id="copy-status-more" aria-live="polite"></p>
+    <button type="button" class="pv-toggle more-toggle" id="pv-toggle-more" aria-expanded="false" aria-controls="prompt-box-more">See the full prompt</button>
+    <div class="pv more-pv" id="pv-more"><pre class="pv-pre" id="prompt-box-more" tabindex="0" aria-label="The Intuifi prompt">Loading the prompt…</pre></div>
     <a class="txt more-call" href="https://calendly.com/crwburgess/intuifi" target="_blank" rel="noopener" data-calendly data-goatcounter-click="book-call-details" data-goatcounter-title="Book a call (details page)">Or book a 30-minute call to talk it through first</a>
   </div>
 </section>
@@ -1590,13 +1594,20 @@ if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitAll);
   }
 
   document.addEventListener('DOMContentLoaded', function(){
+    var moreBox = el('prompt-box-more');
+    if (moreBox) {
+      load(current).then(function(t){ moreBox.textContent = t; }).catch(function(){ moreBox.textContent = 'The prompt did not load. Please refresh the page, or email info@crwburgess.com and I will send it to you.'; });
+      var openPv = function(open){ var pv = el('pv-more'), tg = el('pv-toggle-more'); pv.classList.toggle('is-open', open); tg.setAttribute('aria-expanded', open ? 'true' : 'false'); tg.textContent = open ? 'Show less' : 'See the full prompt'; };
+      el('pv-toggle-more').addEventListener('click', function(){ openPv(!el('pv-more').classList.contains('is-open')); });
+      if (location.hash === '#prompt') openPv(true);
+    }
     var moreBtn = el('copy-btn-more');
     if (moreBtn) moreBtn.addEventListener('click', function(){
       var label = moreBtn.querySelector('span');
       (prompts[current] ? Promise.resolve(prompts[current]) : load(current)).then(copyText).then(function(){
         label.textContent = 'Copied'; el('copy-status-more').textContent = 'Copied. Paste it into Claude to start.';
         clearTimeout(copyTimer); copyTimer = setTimeout(function(){ label.textContent = 'Copy prompt'; el('copy-status-more').textContent = ''; }, 2500);
-      }).catch(function(){ label.textContent = 'Copy failed, try again'; });
+      }).catch(function(){ openPv(true); var r = document.createRange(); r.selectNodeContents(moreBox); var sel = getSelection(); sel.removeAllRanges(); sel.addRange(r); label.textContent = 'Press Ctrl+C'; });
     });
     if (!el('early-access')) return;
     var box = el('prompt-box');
