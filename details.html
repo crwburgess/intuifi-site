@@ -786,7 +786,7 @@ html{scroll-padding-top:var(--hh)}
   <div class="wrap">
     <a href="https://intuifi.io" aria-label="Intuifi home"><span class="logo" role="img" aria-label="Intuifi"></span></a>
     <nav class="nav" aria-label="Main">
-      <a class="pill-btn pill-btn--white" href="/#early-access" data-goatcounter-click="try-it-free-nav-details" data-goatcounter-title="Try it free (header)">Try it free</a>
+      <button type="button" class="pill-btn pill-btn--white" id="copy-btn-nav" data-goatcounter-click="copy-details-nav" data-goatcounter-title="Copy prompt (header)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"></rect><path d="M5 15V5a2 2 0 0 1 2-2h10"></path></svg><span>Copy prompt</span></button>
     </nav>
   </div>
 </header>
@@ -827,7 +827,6 @@ html{scroll-padding-top:var(--hh)}
   <div class="wrap">
     <div class="hiw-head">
       <h2 class="h2">How the free snapshot works</h2>
-      <p class="hiw-intro">The free snapshot runs in Claude and is the quickest way to start. Design partners also get the full report, which I run on an export of their data and which goes into more detail. Next comes memory, so each report shows what's changed since the last.</p>
     </div>
     <div class="hiw-card">
 <div style="display: flex; flex-direction: column">
@@ -1626,9 +1625,9 @@ if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitAll);
       el('pv-toggle-more').addEventListener('click', function(){ openPv(!el('pv-more').classList.contains('is-open')); });
       if (location.hash === '#prompt') openPv(true);
     }
-    [['copy-btn-top','copy-status-top'],['copy-btn-more','copy-status-more']].forEach(function(ids){
+    [['copy-btn-nav',null],['copy-btn-top','copy-status-top'],['copy-btn-more','copy-status-more']].forEach(function(ids){
       var btn = el(ids[0]); if (!btn) return;
-      var label = btn.querySelector('span'), status = el(ids[1]), timer;
+      var label = btn.querySelector('span'), status = (ids[1] && el(ids[1])) || { textContent: '' }, timer;
       btn.addEventListener('click', function(){
         (prompts[current] ? Promise.resolve(prompts[current]) : load(current)).then(copyText).then(function(){
           label.textContent = 'Copied'; status.textContent = 'Copied. Paste it into Claude to start.';
