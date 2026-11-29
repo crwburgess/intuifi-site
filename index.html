@@ -22,6 +22,62 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What does this cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The prompt is free. The free snapshot runs in Claude today, so there is nothing to sign up for and nothing extra to pay. ChatGPT and Microsoft 365 Copilot versions will follow once they've passed testing. The next version, with memory, will be a paid product. Pricing isn't set yet. If you register interest , you'll hear about it before anything changes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is my data handled?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The prompt runs entirely inside your own AI assistant account. It reads only the tools you have connected and any files you attach, and nothing is sent to Intuifi or to me. Your data is handled under the same terms as everything else in that account. Before showing any excerpt, the prompt removes email addresses and phone numbers and replaces names of people and organisations with their role or type, so the snapshot is safer to share. When the memory version arrives, your raw data will still stay in your account. Intuifi will keep only theme names and counts."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How accurate is the output?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "That depends on the quality of the data you upload. Intuifi analyses what is there and surfaces the patterns it finds across it. It will not always get every theme right, and some findings may reflect noise rather than signal. That is why every finding links back to the source data, so you can check what looks right, discard what does not, and act with confidence on what remains. The analysis is a starting point, not a verdict."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you analyse customer feedback?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Start by bringing it together: support tickets, sales notes, survey responses and the backlog. Read all of it, group what keeps coming up into themes in your customers' words, then count how often each one appears and how many accounts it affects. The hard part is doing it honestly, with every finding linked back to what was actually said, so the team can check it rather than argue about it. Intuifi's free snapshot does this inside your own Claude account."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you get insights from support tickets?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Read them alongside what your other teams hear. The same problem often shows up as \"import errors\" in support and \"too hard to get started\" in sales, and neither team sees the whole of it. Intuifi reads tickets, sales notes and the backlog together, counts each theme by team and account, and shows which ones nobody is working on yet."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you prioritise feature requests from customers?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Count who is asking, not just how often: ten requests from one customer are not ten customers. Then check what is already being done about each one, and how long it has been waiting. Intuifi shows each theme with the number of accounts behind it, whether it is growing, and any work already under way, so priorities rest on evidence rather than on whoever asked last, or loudest."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
   "@type": "Organization",
   "name": "Intuifi",
   "url": "https://intuifi.io",
@@ -748,7 +804,7 @@ html{scroll-padding-top:var(--hh)}
   <div class="wrap hero-grid">
     <div class="hero-copy">
       <span class="works-with works-with--hero">Works with Claude</span>
-      <h1>How do you analyse customer feedback?</h1>
+      <h1>The wrong feature costs months. Checking takes five minutes.</h1>
       <p class="hero-sub">Start with Intuifi's free snapshot in Claude. It reads your support tickets, sales notes and backlog, and gives your leadership team one shared report of what keeps coming up, how big each thing is and what's already being done about it, with the evidence behind every finding.</p>
       <div class="hero-ctas">
         <a href="#early-access" class="pill-btn pill-btn--teal" data-open-try data-goatcounter-click="try-it-free-hero" data-goatcounter-title="Try it free (hero)">Try it free</a>
@@ -950,6 +1006,9 @@ html{scroll-padding-top:var(--hh)}
         <details open><summary>What does this cost?</summary><div class="panel"><p>The prompt is free. The free snapshot runs in Claude today, so there is nothing to sign up for and nothing extra to pay. ChatGPT and Microsoft 365 Copilot versions will follow once they've passed testing.</p><p>The next version, with memory, will be a paid product. Pricing isn't set yet. If you <a href="/register">register interest</a>, you'll hear about it before anything changes.</p></div></details>
         <details><summary>How is my data handled?</summary><div class="panel"><p>The prompt runs entirely inside your own AI assistant account. It reads only the tools you have connected and any files you attach, and nothing is sent to Intuifi or to me. Your data is handled under the same terms as everything else in that account.</p><p>Before showing any excerpt, the prompt removes email addresses and phone numbers and replaces names of people and organisations with their role or type, so the snapshot is safer to share.</p><p>When the memory version arrives, your raw data will still stay in your account. Intuifi will keep only theme names and counts.</p></div></details>
         <details><summary>How accurate is the output?</summary><div class="panel"><p>That depends on the quality of the data you upload. Intuifi analyses what is there and surfaces the patterns it finds across it. It will not always get every theme right, and some findings may reflect noise rather than signal. That is why every finding links back to the source data, so you can check what looks right, discard what does not, and act with confidence on what remains. The analysis is a starting point, not a verdict.</p></div></details>
+        <details><summary>How do you analyse customer feedback?</summary><div class="panel"><p>Start by bringing it together: support tickets, sales notes, survey responses and the backlog. Read all of it, group what keeps coming up into themes in your customers' words, then count how often each one appears and how many accounts it affects.</p><p>The hard part is doing it honestly, with every finding linked back to what was actually said, so the team can check it rather than argue about it. Intuifi's free snapshot does this inside your own Claude account.</p></div></details>
+        <details><summary>How do you get insights from support tickets?</summary><div class="panel"><p>Read them alongside what your other teams hear. The same problem often shows up as "import errors" in support and "too hard to get started" in sales, and neither team sees the whole of it.</p><p>Intuifi reads tickets, sales notes and the backlog together, counts each theme by team and account, and shows which ones nobody is working on yet.</p></div></details>
+        <details><summary>How do you prioritise feature requests from customers?</summary><div class="panel"><p>Count who is asking, not just how often: ten requests from one customer are not ten customers. Then check what is already being done about each one, and how long it has been waiting.</p><p>Intuifi shows each theme with the number of accounts behind it, whether it is growing, and any work already under way, so priorities rest on evidence rather than on whoever asked last, or loudest.</p></div></details>
       </div>
     </div>
   </div>
