@@ -782,9 +782,10 @@ html{scroll-padding-top:var(--hh)}
 @media(max-width:640px){.more-intro .intro-links{flex-wrap:nowrap;gap:10px}.more-intro .intro-links .pill-btn{flex:1 1 0;min-width:0;height:52px;padding:0 12px;font-size:15px;gap:8px}.more-intro{padding:48px 0 40px}.more-intro h1{font-size:36px}.more-cta{padding:52px 0}.more-cta h2{font-size:26px}}
 
 /* Slimmer "What it reads" section */
-.hiw-card{grid-template-columns:minmax(0,1fr) minmax(0,380px);padding:32px 36px;align-items:center}
-@media(min-width:1001px){.hiw-card > div:first-child{padding-top:64px}}
-.hiw-diagram{max-width:380px;justify-self:end;width:100%}
+.hiw-card{grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:56px;padding:28px 36px 28px 44px;align-items:stretch}
+.hiw-diagram{max-width:440px;justify-self:end;width:100%;align-self:start}
+/* Each point lines up with the part of the diagram it describes: assistant, tools, snapshot */
+@media(min-width:1001px){.hiw-card > div:first-child{display:grid !important;grid-template-rows:repeat(3,1fr);align-items:center}.hiw-card .hiw-s{padding:0 !important}.hiw-card .hiw-s .body{max-width:440px}}
 @media(max-width:1000px){.hiw-card{grid-template-columns:1fr}.hiw-diagram{justify-self:center}}
 
 /* Site menu */
@@ -855,11 +856,11 @@ html{scroll-padding-top:var(--hh)}
 <div style="display: flex; flex-direction: column">
         <div class="hiw-s" style="padding: 14px 0; display: flex; flex-direction: column; justify-content: center; gap: 12px">
           <div style="display: flex; align-items: center; gap: 16px"><h3 style="margin: 0; font-size: 24px; font-weight: 700; line-height: 1.25; letter-spacing: -.01em; white-space: normal">Use the assistant you already use</h3></div>
-          <p class="body" style="font-size: 17px">The free snapshot runs in the AI assistant you already use, so there's no new app and no new login.</p>
+          <p class="body" style="font-size: 17px">Runs in the AI assistant you already use. No new app, no new login.</p>
         </div>
         <div class="hiw-s" style="padding: 14px 0; display: flex; flex-direction: column; justify-content: center; gap: 12px">
           <div style="display: flex; align-items: center; gap: 16px"><h3 style="margin: 0; font-size: 24px; font-weight: 700; line-height: 1.25; letter-spacing: -.01em; white-space: normal">Built from your team's own work</h3></div>
-          <p class="body" style="font-size: 17px">Intuifi reads the tools connected to your assistant. Your data stays in your own account and nothing is sent to Intuifi.</p>
+          <p class="body" style="font-size: 17px">Reads the tools you've connected. Your data stays in your own account.</p>
         </div>
         <div class="hiw-s" style="padding: 14px 0; display: flex; flex-direction: column; justify-content: center; gap: 12px">
           <div style="display: flex; align-items: center; gap: 16px"><h3 style="margin: 0; font-size: 24px; font-weight: 700; line-height: 1.25; letter-spacing: -.01em; white-space: normal">Everyone sees the same picture</h3></div>
