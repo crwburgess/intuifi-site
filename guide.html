@@ -684,13 +684,24 @@ html{scroll-padding-top:var(--hh)}
 @media(max-width:640px){.more-intro .intro-links{flex-wrap:nowrap;gap:10px}.more-intro .intro-links .pill-btn{flex:1 1 0;min-width:0;height:52px;padding:0 12px;font-size:15px;gap:8px}.more-intro{padding:48px 0 40px}.more-intro h1{font-size:36px}.more-cta{padding:52px 0}.more-cta h2{font-size:26px}}
 .g-pic{padding:72px 0}
 .g-pic .side{opacity:1}
-.g-pic .wif-step{opacity:1;visibility:visible;transform:none;align-self:stretch;width:100%}
-.roles{padding:96px 0;background:#fff}
+.g-pic .wif-step{animation:none !important;opacity:1;visibility:visible;transform:none;align-self:stretch;width:100%}
+.flow-sec{padding:96px 0;background:#fff}
+.flow{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:28px;position:relative}
+.flow-step:not(:last-child)::after{content:"";position:absolute;top:23px;left:58px;right:-18px;height:2px;background:#3abcb5}
+.flow-step{position:relative}
+.flow-num{position:relative;z-index:1;display:flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:#0f625c;color:#fff;font-size:18px;font-weight:700;box-shadow:0 0 0 6px #fff}
+.flow-step h3{margin:22px 0 8px;font-size:19px;font-weight:700;line-height:1.3;color:var(--ink)}
+.flow-step p{margin:0;font-size:15.5px;line-height:1.55;color:var(--ink-mid)}
+.roles{padding:96px 0;background:#e3eeeb}
 .role-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:40px}
-.role{background:#f6f9f8;border:1px solid var(--line);border-radius:20px;padding:32px;scroll-margin-top:96px}
-.role h3{margin:0 0 10px;font-size:22px;font-weight:700;line-height:1.3;color:var(--ink)}
-.role p{margin:0;font-size:17px;line-height:1.6;color:var(--ink-mid)}
-@media(max-width:760px){.g-pic{padding:48px 0}.roles{padding:64px 0}.role-grid{grid-template-columns:1fr}.role{padding:24px}}
+.role{background:#fff;border-radius:20px;padding:30px 32px;box-shadow:0 10px 28px rgba(15,46,42,.07);scroll-margin-top:96px;display:flex;flex-direction:column;gap:12px}
+.role-top{display:flex;align-items:center;gap:14px}
+.role-ic{flex:none;width:44px;height:44px;border-radius:12px;background:#e1f3f0;color:#0f625c;display:flex;align-items:center;justify-content:center}
+.role h3{margin:0;font-size:21px;font-weight:700;color:var(--ink)}
+.role-now{margin:4px 0 0;font-size:16px;line-height:1.55;color:var(--ink-mid)}
+.role-do{margin:0;padding-left:14px;border-left:3px solid #3abcb5;font-size:17px;font-weight:600;line-height:1.5;color:var(--ink)}
+@media(max-width:900px){.flow{grid-template-columns:1fr;gap:28px}.flow-step:not(:last-child)::after{display:none}.flow::before{content:"";position:absolute;top:24px;bottom:24px;left:23px;right:auto;width:2px;height:auto;background:linear-gradient(180deg,#3abcb5,#0f625c)}.flow-step{padding-left:72px;min-height:48px}.flow-num{position:absolute;left:0;top:0}.flow-step h3{margin:10px 0 6px}}
+@media(max-width:760px){.g-pic{padding:48px 0}.flow-sec,.roles{padding:64px 0}.role-grid{grid-template-columns:1fr}.role{padding:24px}}
 .role-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:40px}
 .role{background:#f6f9f8;border:1px solid var(--line);border-radius:20px;padding:32px;scroll-margin-top:96px}
 .role h3{margin:0 0 10px;font-size:22px;font-weight:700;line-height:1.3;color:var(--ink)}
@@ -721,7 +732,7 @@ html{scroll-padding-top:var(--hh)}
   <div class="wrap">
     <p class="eyebrow">Guide</p>
     <h1>How to analyse customer feedback across your teams.</h1>
-    <p class="lede">Sales says you're losing deals on price, product says customers want integrations, support says onboarding is too slow. The answer is usually already in what customers have told you. The work is bringing it together and counting it honestly.</p>
+    <p class="lede">What you need to decide what to fix or build next is usually already in what customers have told your teams. Here's how to bring it together and count it honestly, so everyone works from the same picture.</p>
   </div>
 </section>
 
@@ -793,17 +804,17 @@ html{scroll-padding-top:var(--hh)}
 </section>
 
 <!-- ============ HOW TO DO IT ============ -->
-<section class="qs" id="how">
+<section class="flow-sec" id="how">
   <div class="wrap">
     <div class="hiw-head">
-      <h2 class="h2">How to do it</h2>
+      <h2 class="h2">Five steps from scattered feedback to a decision</h2>
     </div>
-    <ol class="qs-list">
-      <li class="qs-item"><span class="qs-num" aria-hidden="true">1</span><div><h3 class="qs-q">Pick the decision</h3><p class="body">What to fix or build next, why deals are lost, or what the board needs to know.</p></div></li>
-      <li class="qs-item"><span class="qs-num" aria-hidden="true">2</span><div><h3 class="qs-q">Bring it together</h3><p class="body">A few months of tickets, sales notes, survey responses and the backlog, each linked to its original.</p></div></li>
-      <li class="qs-item"><span class="qs-num" aria-hidden="true">3</span><div><h3 class="qs-q">Group it into themes in your customers' words</h3><p class="body">The same problem counts once, however each team describes it.</p></div></li>
-      <li class="qs-item"><span class="qs-num" aria-hidden="true">4</span><div><h3 class="qs-q">Count items and accounts</h3><p class="body">Ten complaints from one customer are not ten customers.</p></div></li>
-      <li class="qs-item"><span class="qs-num" aria-hidden="true">5</span><div><h3 class="qs-q">Link every finding to its evidence</h3><p class="body">And check what's already being done about each theme.</p></div></li>
+    <ol class="flow">
+      <li class="flow-step"><span class="flow-num" aria-hidden="true">1</span><h3>Pick the decision</h3><p>What to fix or build next, why deals are lost, or what the board needs to know.</p></li>
+      <li class="flow-step"><span class="flow-num" aria-hidden="true">2</span><h3>Bring it together</h3><p>A few months of tickets, sales notes, survey responses and the backlog, each linked to its original.</p></li>
+      <li class="flow-step"><span class="flow-num" aria-hidden="true">3</span><h3>Group it into themes</h3><p>In your customers' words. The same problem counts once, however each team describes it.</p></li>
+      <li class="flow-step"><span class="flow-num" aria-hidden="true">4</span><h3>Count items and accounts</h3><p>Ten complaints from one customer are not ten customers.</p></li>
+      <li class="flow-step"><span class="flow-num" aria-hidden="true">5</span><h3>Link it to the evidence</h3><p>Every finding one click from the original, and a check on what's already being done.</p></li>
     </ol>
   </div>
 </section>
@@ -818,10 +829,10 @@ html{scroll-padding-top:var(--hh)}
       <h2 class="h2">From your seat</h2>
     </div>
     <div class="role-grid">
-      <article class="role" id="founders"><h3>For founders</h3><p>Three teams, three stories, and you decide. Ask for the count, not the opinion: the theme every team raises in different words is usually the one.</p></article>
-      <article class="role" id="product"><h3>For product</h3><p>Priorities drift towards whoever asks loudest. Rank the backlog by how often customers raise each problem, with their words attached.</p></article>
-      <article class="role" id="delivery"><h3>For delivery</h3><p>The same problems come up in every retro and nobody counts them. Count themes across projects and a pattern becomes hard to ignore.</p></article>
-      <article class="role" id="leadership"><h3>For leadership</h3><p>Board updates rest on whatever reached you. Ask for evidence, not opinions, with every claim linked to its source.</p></article>
+      <article class="role" id="founders"><div class="role-top"><span class="role-ic" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg></span><h3>For founders</h3></div><p class="role-now">Three teams, three stories, and you decide.</p><p class="role-do">Ask for the count, not the opinion. The theme every team raises in different words is usually the one.</p></article>
+      <article class="role" id="product"><div class="role-top"><span class="role-ic" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h12M8 12h12M8 18h12"/><circle cx="4" cy="6" r="1"/><circle cx="4" cy="12" r="1"/><circle cx="4" cy="18" r="1"/></svg></span><h3>For product</h3></div><p class="role-now">Priorities drift towards whoever asks loudest.</p><p class="role-do">Rank the backlog by how often customers raise each problem, with their words attached.</p></article>
+      <article class="role" id="delivery"><div class="role-top"><span class="role-ic" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg></span><h3>For delivery</h3></div><p class="role-now">The same problems come up in every retro, and nobody counts them.</p><p class="role-do">Count themes across projects, and a pattern becomes hard to ignore.</p></article>
+      <article class="role" id="leadership"><div class="role-top"><span class="role-ic" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><h3>For leadership</h3></div><p class="role-now">Board updates rest on whatever reached you.</p><p class="role-do">Ask for evidence, not opinions, with every claim linked to its source.</p></article>
     </div>
   </div>
 </section>
