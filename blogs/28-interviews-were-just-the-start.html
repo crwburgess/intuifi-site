@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>28 Interviews Were Just the Start | Intuifi Blog</title>
+  <title>28 Interviews Were Just the Start | Intuifi</title>
   <meta name="description" content="28 interviews with tech leaders, and a real backlog test, shaped Intuifi: evidence-based reports leadership can actually trust.">
   <link rel="canonical" href="https://intuifi.io/blogs/28-interviews-were-just-the-start">
-  <meta property="og:title" content="28 Interviews Were Just the Start | Intuifi Blog">
+  <meta property="og:title" content="28 Interviews Were Just the Start | Intuifi">
   <meta property="og:description" content="28 interviews with tech leaders, and a real backlog test, shaped Intuifi: evidence-based reports leadership can actually trust.">
   <meta property="og:image" content="https://intuifi.io/assets/intuifi-og-image.png">
   <meta property="og:url" content="https://intuifi.io/blogs/28-interviews-were-just-the-start">
   <meta property="og:type" content="article">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="28 Interviews Were Just the Start | Intuifi Blog">
+  <meta name="twitter:title" content="28 Interviews Were Just the Start | Intuifi">
   <meta name="twitter:description" content="28 interviews with tech leaders, and a real backlog test, shaped Intuifi: evidence-based reports leadership can actually trust.">
   <meta name="twitter:image" content="https://intuifi.io/assets/intuifi-og-image.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -83,17 +83,41 @@
     .site-footer{background:var(--brand);padding:20px;text-align:center;margin-top:0;}
     .site-footer p{margin:0;font-size:13px;color:rgba(255,255,255,0.7);}
   </style>
+<style>
+/* Site menu (shared with the main pages) */
+.ix-header{background:#0b3b37;position:sticky;top:0;z-index:50;font-family:Roboto,'Helvetica Neue',Arial,sans-serif}
+.ix-wrap{max-width:1088px;margin:0 auto;padding:0 24px;height:84px;display:flex;align-items:center;justify-content:space-between;gap:16px;position:relative}
+.ix-logo{height:41px;width:auto;display:block}
+.ix-nav{display:flex;align-items:center;gap:28px}
+.ix-links{display:flex;align-items:center;gap:28px}
+.ix-links a{font-size:15px;font-weight:500;color:#cfe7e2;text-decoration:none;white-space:nowrap}
+.ix-links a:hover,.ix-links a[aria-current="page"]{color:#fff}
+.ix-cta{display:inline-flex;align-items:center;height:44px;padding:0 20px;border-radius:999px;background:#fff;color:#0b3b37;font-size:15px;font-weight:700;text-decoration:none;white-space:nowrap}
+.ix-toggle{display:none;width:40px;height:40px;border:1px solid rgba(255,255,255,.28);border-radius:10px;background:transparent;color:#fff;cursor:pointer;align-items:center;justify-content:center}
+@media(max-width:860px){
+  .ix-wrap{height:64px}.ix-logo{height:32px}.ix-nav{gap:10px}.ix-cta{height:38px;padding:0 14px;font-size:13px}
+  .ix-toggle{display:inline-flex}
+  .ix-links{display:none;position:absolute;left:0;right:0;top:100%;background:#0b3b37;flex-direction:column;align-items:flex-start;gap:0;padding:8px 24px 20px;border-top:1px solid rgba(255,255,255,.12)}
+  .ix-header.menu-open .ix-links{display:flex}
+  .ix-links a{display:block;width:100%;padding:14px 0;font-size:17px;border-bottom:1px solid rgba(255,255,255,.08)}
+}
+</style>
 </head>
 <body>
 
-  <header class="site-header">
-    <div class="inner">
-      <a href="/"><img class="logo" src="/assets/logo.png" alt="Intuifi logo"></a>
-    </div>
-  </header>
+  <header class="ix-header">
+  <div class="ix-wrap">
+    <a href="/" aria-label="Intuifi home"><img class="ix-logo" src="/assets/logo.svg" alt="Intuifi"></a>
+    <nav class="ix-nav" aria-label="Main">
+      <div class="ix-links" id="site-menu"><a href="/details">How it works</a><a href="/blogs" aria-current="page">What I've learned</a></div>
+      <a class="ix-cta" href="/?ref=blog#early-access">Try it free</a>
+      <button type="button" class="ix-toggle" aria-label="Menu" aria-expanded="false" aria-controls="site-menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </nav>
+  </div>
+</header>
 
   <div class="inner">
-    <a class="back-link" href="/blogs">&larr; Back to the blog</a>
+    <a class="back-link" href="/blogs">&larr; All posts</a>
 
     <article>
       <h1 class="post-title">28 Interviews Were Just the Start</h1>
@@ -162,5 +186,9 @@
   <script data-goatcounter="https://intuifi.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
   <noscript><img src="https://intuifi.goatcounter.com/count?p=/blogs/28-interviews-were-just-the-start" alt="" referrerpolicy="no-referrer-when-downgrade"></noscript>
 
+<script>
+(function(){var h=document.querySelector('.ix-header'),b=h&&h.querySelector('.ix-toggle');if(!b)return;
+b.addEventListener('click',function(){var o=h.classList.toggle('menu-open');b.setAttribute('aria-expanded',o?'true':'false');});})();
+</script>
 </body>
 </html>
