@@ -709,6 +709,20 @@ html{scroll-padding-top:var(--hh)}
 .fits blockquote{margin:0;font-size:24px;line-height:1.45;font-style:italic;color:var(--ink);border-left:3px solid #3abcb5;padding-left:24px}
 .fits cite{display:block;margin-top:14px;font-size:15px;font-style:normal;color:var(--ink-mid)}
 @media(max-width:760px){.roles,.fits{padding:64px 0}.role-grid,.fits-grid{grid-template-columns:1fr}.role{padding:24px}.fits-grid{gap:32px}.fits blockquote{font-size:20px}}
+
+/* Site menu */
+.nav-links{display:flex;align-items:center;gap:28px}
+.nav-links a{font-size:15px;font-weight:500;color:#cfe7e2;text-decoration:none;white-space:nowrap}
+.nav-links a:hover,.nav-links a[aria-current="page"]{color:#fff}
+.nav-toggle{display:none;width:40px;height:40px;border:1px solid rgba(255,255,255,.28);border-radius:10px;background:transparent;color:#fff;cursor:pointer;align-items:center;justify-content:center}
+@media(max-width:860px){
+  .site-header .nav{gap:10px}
+  .nav-toggle{display:inline-flex}
+  .nav-links{display:none;position:absolute;left:0;right:0;top:100%;background:var(--brand-dark);flex-direction:column;align-items:flex-start;gap:0;padding:8px 24px 20px;border-top:1px solid rgba(255,255,255,.12)}
+  .site-header.menu-open .nav-links{display:flex}
+  .nav-links a{display:block;width:100%;padding:14px 0;font-size:17px;border-bottom:1px solid rgba(255,255,255,.08)}
+}
+
 </style>
 </head>
 <body>
@@ -716,7 +730,9 @@ html{scroll-padding-top:var(--hh)}
   <div class="wrap">
     <a href="https://intuifi.io" aria-label="Intuifi home"><span class="logo" role="img" aria-label="Intuifi"></span></a>
     <nav class="nav" aria-label="Main">
+      <div class="nav-links" id="site-menu"><a href="/details" data-goatcounter-click="nav-details" data-goatcounter-title="How it works (menu)">How it works</a><a href="/guide" aria-current="page" data-goatcounter-click="nav-guide" data-goatcounter-title="Analysing feedback (menu)">Analysing feedback</a><a href="/blogs" data-goatcounter-click="nav-blogs" data-goatcounter-title="What I've learned (menu)">What I've learned</a></div>
       <button type="button" class="pill-btn pill-btn--white" id="copy-btn-nav" data-goatcounter-click="copy-details-nav" data-goatcounter-title="Copy prompt (header)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"></rect><path d="M5 15V5a2 2 0 0 1 2-2h10"></path></svg><span>Copy prompt</span></button>
+      <button type="button" class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="site-menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     </nav>
   </div>
 </header>
@@ -1216,6 +1232,13 @@ document.querySelectorAll('.g-pic .wif-toggle').forEach(function(tg){
     });
   });
 });
+</script>
+<script>
+/* Scale the drawn diagrams to their containers */
+if (window.fitAll) { fitAll(); window.addEventListener('resize', fitAll); if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitAll); }
+/* Site menu toggle on small screens */
+(function(){var h=document.querySelector('.site-header'),b=h&&h.querySelector('.nav-toggle');if(!b)return;
+b.addEventListener('click',function(){var o=h.classList.toggle('menu-open');b.setAttribute('aria-expanded',o?'true':'false');});})();
 </script>
 </body>
 </html>

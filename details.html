@@ -443,8 +443,8 @@ html{scroll-padding-top:var(--hh)}
 .qs-q{margin:6px 0 10px;font-size:20px;font-weight:700;line-height:1.35;color:var(--ink)}
 @media(max-width:640px){.qs{padding:64px 0}.qs-list{gap:12px;margin-top:28px}.qs-item{padding:18px 18px;gap:14px;align-items:center}.qs-item .body{display:none}.qs-q{margin:0;font-size:17px}.qs-num{height:34px;min-width:44px;font-size:15px}}
 @media (max-width:760px){.qs{padding:72px 0}.qs-list{grid-template-columns:1fr}.qs-item{padding:22px}.qs-q{font-size:18px}}
-.hiw{background:#fff;padding:112px 0}
-.hiw .wrap{display:flex;flex-direction:column;gap:56px}
+.hiw{background:#fff;padding:80px 0}
+.hiw .wrap{display:flex;flex-direction:column;gap:36px}
 .hiw-head{display:flex;flex-direction:column;gap:16px}
 .hiw-card{background:var(--bg-grey);border:1px solid var(--line);border-radius:28px;padding:40px 36px 40px 44px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,520px);gap:16px;align-items:start}
 .hiw-diagram{min-width:0}
@@ -780,6 +780,25 @@ html{scroll-padding-top:var(--hh)}
 .more-cta .more-links .pill-btn{height:56px;padding:0 28px;font-size:17px}
 @media(max-width:640px){.more-cta .more-links{flex-direction:column;align-items:stretch;width:100%}.more-cta .more-links .pill-btn{width:100%}}
 @media(max-width:640px){.more-intro .intro-links{flex-wrap:nowrap;gap:10px}.more-intro .intro-links .pill-btn{flex:1 1 0;min-width:0;height:52px;padding:0 12px;font-size:15px;gap:8px}.more-intro{padding:48px 0 40px}.more-intro h1{font-size:36px}.more-cta{padding:52px 0}.more-cta h2{font-size:26px}}
+
+/* Slimmer "What it reads" section */
+.hiw-card{grid-template-columns:minmax(0,1fr) minmax(0,380px);padding:32px 36px;align-items:center}
+.hiw-diagram{max-width:380px;justify-self:end;width:100%}
+@media(max-width:1000px){.hiw-card{grid-template-columns:1fr}.hiw-diagram{justify-self:center}}
+
+/* Site menu */
+.nav-links{display:flex;align-items:center;gap:28px}
+.nav-links a{font-size:15px;font-weight:500;color:#cfe7e2;text-decoration:none;white-space:nowrap}
+.nav-links a:hover,.nav-links a[aria-current="page"]{color:#fff}
+.nav-toggle{display:none;width:40px;height:40px;border:1px solid rgba(255,255,255,.28);border-radius:10px;background:transparent;color:#fff;cursor:pointer;align-items:center;justify-content:center}
+@media(max-width:860px){
+  .site-header .nav{gap:10px}
+  .nav-toggle{display:inline-flex}
+  .nav-links{display:none;position:absolute;left:0;right:0;top:100%;background:var(--brand-dark);flex-direction:column;align-items:flex-start;gap:0;padding:8px 24px 20px;border-top:1px solid rgba(255,255,255,.12)}
+  .site-header.menu-open .nav-links{display:flex}
+  .nav-links a{display:block;width:100%;padding:14px 0;font-size:17px;border-bottom:1px solid rgba(255,255,255,.08)}
+}
+
 </style>
 </head>
 <body>
@@ -787,7 +806,9 @@ html{scroll-padding-top:var(--hh)}
   <div class="wrap">
     <a href="https://intuifi.io" aria-label="Intuifi home"><span class="logo" role="img" aria-label="Intuifi"></span></a>
     <nav class="nav" aria-label="Main">
+      <div class="nav-links" id="site-menu"><a href="/details" aria-current="page" data-goatcounter-click="nav-details" data-goatcounter-title="How it works (menu)">How it works</a><a href="/guide" data-goatcounter-click="nav-guide" data-goatcounter-title="Analysing feedback (menu)">Analysing feedback</a><a href="/blogs" data-goatcounter-click="nav-blogs" data-goatcounter-title="What I've learned (menu)">What I've learned</a></div>
       <button type="button" class="pill-btn pill-btn--white" id="copy-btn-nav" data-goatcounter-click="copy-details-nav" data-goatcounter-title="Copy prompt (header)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"></rect><path d="M5 15V5a2 2 0 0 1 2-2h10"></path></svg><span>Copy prompt</span></button>
+      <button type="button" class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="site-menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     </nav>
   </div>
 </header>
@@ -831,20 +852,17 @@ html{scroll-padding-top:var(--hh)}
     </div>
     <div class="hiw-card">
 <div style="display: flex; flex-direction: column">
-        <div class="hiw-s" style="height: 200px; display: flex; flex-direction: column; justify-content: center; gap: 12px">
-          <p class="eyebrow" style="padding-left: 68px; margin-bottom: -4px">How it connects</p>
-          <div style="display: flex; align-items: center; gap: 16px"><span style="height: 40px; min-width: 52px; border-radius: 999px; background: #e1f3f0; color: #12635c; font-size: 17px; font-weight: 700; display: flex; align-items: center; justify-content: center">01</span><h3 style="margin: 0; font-size: 24px; font-weight: 700; line-height: 1.25; letter-spacing: -.01em; white-space: normal">Use the assistant you already use</h3></div>
-          <p class="body" style="font-size: 18px; padding-left: 68px">The free snapshot runs in the AI assistant you already use, so there's no new app and no new login.</p>
+        <div class="hiw-s" style="padding: 14px 0; display: flex; flex-direction: column; justify-content: center; gap: 12px">
+          <div style="display: flex; align-items: center; gap: 16px"><h3 style="margin: 0; font-size: 24px; font-weight: 700; line-height: 1.25; letter-spacing: -.01em; white-space: normal">Use the assistant you already use</h3></div>
+          <p class="body" style="font-size: 17px">The free snapshot runs in the AI assistant you already use, so there's no new app and no new login.</p>
         </div>
-        <div class="hiw-s" style="height: 200px; display: flex; flex-direction: column; justify-content: center; gap: 12px">
-          <p class="eyebrow" style="padding-left: 68px; margin-bottom: -4px">How it happens</p>
-          <div style="display: flex; align-items: center; gap: 16px"><span style="height: 40px; min-width: 52px; border-radius: 999px; background: #e1f3f0; color: #12635c; font-size: 17px; font-weight: 700; display: flex; align-items: center; justify-content: center">02</span><h3 style="margin: 0; font-size: 24px; font-weight: 700; line-height: 1.25; letter-spacing: -.01em; white-space: normal">Built from your team's own work</h3></div>
-          <p class="body" style="font-size: 18px; padding-left: 68px">Intuifi reads the tools connected to your assistant. Your data stays in your own account and nothing is sent to Intuifi.</p>
+        <div class="hiw-s" style="padding: 14px 0; display: flex; flex-direction: column; justify-content: center; gap: 12px">
+          <div style="display: flex; align-items: center; gap: 16px"><h3 style="margin: 0; font-size: 24px; font-weight: 700; line-height: 1.25; letter-spacing: -.01em; white-space: normal">Built from your team's own work</h3></div>
+          <p class="body" style="font-size: 17px">Intuifi reads the tools connected to your assistant. Your data stays in your own account and nothing is sent to Intuifi.</p>
         </div>
-        <div class="hiw-s" style="height: 200px; display: flex; flex-direction: column; justify-content: center; gap: 12px">
-          <p class="eyebrow" style="padding-left: 68px; margin-bottom: -4px">What you get</p>
-          <div style="display: flex; align-items: center; gap: 16px"><span style="height: 40px; min-width: 52px; border-radius: 999px; background: #e1f3f0; color: #12635c; font-size: 17px; font-weight: 700; display: flex; align-items: center; justify-content: center">03</span><h3 style="margin: 0; font-size: 24px; font-weight: 700; line-height: 1.25; letter-spacing: -.01em; white-space: normal">Everyone sees the same picture</h3></div>
-          <p class="body" style="font-size: 18px; padding-left: 68px">What keeps coming up, how often, and the evidence behind it.</p>
+        <div class="hiw-s" style="padding: 14px 0; display: flex; flex-direction: column; justify-content: center; gap: 12px">
+          <div style="display: flex; align-items: center; gap: 16px"><h3 style="margin: 0; font-size: 24px; font-weight: 700; line-height: 1.25; letter-spacing: -.01em; white-space: normal">Everyone sees the same picture</h3></div>
+          <p class="body" style="font-size: 17px">What keeps coming up, how often, and the evidence behind it.</p>
         </div>
       </div>
       <div class="hiw-diagram" aria-hidden="true">
@@ -869,17 +887,17 @@ html{scroll-padding-top:var(--hh)}
       <div style="display: flex; flex-direction: column">
       <div style="display: flex; gap: 12px">
         <div style="display: flex; flex-direction: column; align-items: center"><span style="height: 32px; min-width: 44px; border-radius: 999px; background: #e1f3f0; color: #12635c; font-size: 15px; font-weight: 700; display: flex; align-items: center; justify-content: center">01</span><span style="flex: 1; width: 1.5px; background: #c5d3d1; margin-top: 6px"></span></div>
-        <div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px; padding: 3px 0 28px"><p class="eyebrow" style="font-size: 11px">How it connects</p><h3 style="margin: 0; font-size: 19px; font-weight: 700; line-height: 1.3">Use the assistant you already use</h3><p class="body-s">The free snapshot runs in the AI assistant you already use, so there's no new app and no new login.</p></div>
+        <div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px; padding: 3px 0 28px"><h3 style="margin: 0; font-size: 19px; font-weight: 700; line-height: 1.3">Use the assistant you already use</h3><p class="body-s">The free snapshot runs in the AI assistant you already use, so there's no new app and no new login.</p></div>
         <div style="display: flex; align-items: center; padding-bottom: 28px"><span style="width: 52px; height: 52px; box-sizing: border-box; background: #ffffff; border: 1.5px solid #12635c; border-radius: 12px; display: flex; align-items: center; justify-content: center; position: relative"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#12635c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Your AI assistant"><path d="M21 14.5a2 2 0 0 1-2 2H8.5L4 20.5V5.5a2 2 0 0 1 2-2h13a2 2 0 0 1 2 2z"></path><path d="M12.5 6.6l.85 2.15 2.15.85-2.15.85-.85 2.15-.85-2.15-2.15-.85 2.15-.85z" fill="#2bb3a3" stroke="#2bb3a3" stroke-width="1"></path></svg><span style="position: absolute; right: -9px; bottom: -9px; width: 24px; height: 24px; box-sizing: border-box; background: #ffffff; border: 1.5px dashed #12635c; border-radius: 7px; display: flex; align-items: center; justify-content: center"><svg width="8" height="14" viewBox="0 0 60 104" fill="none" aria-label="Intuifi"><path d="M29 20 44 29M45 40 27 50" stroke="#8fb5b0" stroke-width="3" stroke-linecap="round"></path><circle cx="22" cy="14" r="9" stroke="#8fb5b0" stroke-width="3.5"></circle><circle cx="50" cy="34" r="7" stroke="#8fb5b0" stroke-width="3.5"></circle><circle cx="22" cy="54" r="5" stroke="#8fb5b0" stroke-width="3.5"></circle><rect x="18.5" y="64" width="7" height="36" rx="1" fill="#12635c"></rect></svg></span></span></div>
       </div>
       <div style="display: flex; gap: 12px">
         <div style="display: flex; flex-direction: column; align-items: center"><span style="height: 32px; min-width: 44px; border-radius: 999px; background: #e1f3f0; color: #12635c; font-size: 15px; font-weight: 700; display: flex; align-items: center; justify-content: center">02</span><span style="flex: 1; width: 1.5px; background: #c5d3d1; margin-top: 6px"></span></div>
-        <div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px; padding: 3px 0 28px"><p class="eyebrow" style="font-size: 11px">How it happens</p><h3 style="margin: 0; font-size: 19px; font-weight: 700; line-height: 1.3">Built from your team's own work</h3><p class="body-s">Intuifi reads the tools connected to your assistant. Your data stays in your own account and nothing is sent to Intuifi.</p></div>
+        <div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px; padding: 3px 0 28px"><h3 style="margin: 0; font-size: 19px; font-weight: 700; line-height: 1.3">Built from your team's own work</h3><p class="body-s">Intuifi reads the tools connected to your assistant. Your data stays in your own account and nothing is sent to Intuifi.</p></div>
         <div style="display: flex; align-items: center; padding-bottom: 28px"><span style="width: 52px; height: 52px; box-sizing: border-box; background: #ffffff; border: 1px solid #e3e9e8; border-radius: 12px; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#12635c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M8 13h2"></path><path d="M14 13h2"></path><path d="M8 17h2"></path><path d="M14 17h2"></path></svg></span></div>
       </div>
       <div style="display: flex; gap: 12px">
         <div style="display: flex; flex-direction: column; align-items: center"><span style="height: 32px; min-width: 44px; border-radius: 999px; background: #e1f3f0; color: #12635c; font-size: 15px; font-weight: 700; display: flex; align-items: center; justify-content: center">03</span></div>
-        <div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px; padding: 3px 0 0px"><p class="eyebrow" style="font-size: 11px">What you get</p><h3 style="margin: 0; font-size: 19px; font-weight: 700; line-height: 1.3">Everyone sees the same picture</h3><p class="body-s">What keeps coming up, how often, and the evidence behind it.</p></div>
+        <div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px; padding: 3px 0 0px"><h3 style="margin: 0; font-size: 19px; font-weight: 700; line-height: 1.3">Everyone sees the same picture</h3><p class="body-s">What keeps coming up, how often, and the evidence behind it.</p></div>
         <div style="display: flex; align-items: center; padding-bottom: 0px"><div style="width: 52px; min-width: 52px; box-sizing: border-box; background: #ffffff; border: 1px solid #e3e9e8; border-radius: 12px; display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 10px 0; border-top: 3px solid #12635c; gap: 8px"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#12635c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" x2="18" y1="20" y2="10"></line><line x1="12" x2="12" y1="20" y2="4"></line><line x1="6" x2="6" y1="20" y2="14"></line></svg><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#12635c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"></path><path d="M9 18h6"></path><path d="M10 22h4"></path></svg><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#12635c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="m9 15 2 2 4-4"></path></svg></div></div>
       </div>
       </div>
@@ -890,7 +908,7 @@ html{scroll-padding-top:var(--hh)}
 </section>
 <!-- ============ WHO IT'S FOR ============ -->
 <!-- ============ LINK TO THE GUIDE ============ -->
-<section class="qs" id="who-its-for" style="padding-bottom:0">
+<section class="qs" id="guide-link" style="padding-bottom:0">
   <div class="wrap">
     <div class="hiw-head">
       <h2 class="h2">What it changes for your team</h2>
@@ -1359,6 +1377,13 @@ document.addEventListener('DOMContentLoaded', function(){
     load().then(function(){ Calendly.initPopupWidget({ url: url }); }).catch(function(){ window.open(a.href, '_blank', 'noopener'); });
   });
 })();
+</script>
+<script>
+/* Scale the drawn diagrams to their containers */
+if (window.fitAll) { fitAll(); window.addEventListener('resize', fitAll); if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitAll); }
+/* Site menu toggle on small screens */
+(function(){var h=document.querySelector('.site-header'),b=h&&h.querySelector('.nav-toggle');if(!b)return;
+b.addEventListener('click',function(){var o=h.classList.toggle('menu-open');b.setAttribute('aria-expanded',o?'true':'false');});})();
 </script>
 </body>
 </html>
