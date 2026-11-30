@@ -1,6 +1,6 @@
 # Intuifi
 
-> Intuifi reads a company's support tickets, sales notes, feedback and backlog together and produces a snapshot of what keeps coming up, how big each thing is, who it affects and what's already being done about it, with every finding linked to its evidence. It's for scaling companies that have split into departments and find the whole picture harder to see. The snapshot is a free prompt that runs inside the user's own Claude account.
+> Intuifi reads a company's support tickets, sales notes, feedback and backlog together and produces a snapshot of what keeps coming up, how big each thing is, who it affects and what's already being done about it, with every finding linked to its evidence. It's for scaling companies that have split into departments and find the whole picture harder to see. The snapshot is a free prompt that runs inside the AI assistant the user already has.
 
 Intuifi is built and run by Chris Burgess, a product leader based in Ireland. It's independent and not affiliated with Anthropic, OpenAI or Microsoft.
 
@@ -19,7 +19,8 @@ Key facts:
 ## Main pages
 
 - [Homepage](https://intuifi.io/): what Intuifi does, who it's for, the free snapshot and common questions about analysing customer feedback, support tickets and backlogs
-- [How Intuifi works](https://intuifi.io/details): the snapshot step by step, what changes for Product, Founders, Delivery and Leadership, the full prompt and the full FAQ on cost, data handling and accuracy
+- [How Intuifi works](https://intuifi.io/details): the snapshot step by step, the full prompt and the full FAQ on cost, data handling and accuracy
+- [How to analyse customer feedback across your teams](https://intuifi.io/guide): a short guide to bringing together what customers tell support, sales and product, with advice for founders and leaders, product and delivery
 - [Become a design partner](https://intuifi.io/register): get the full report on your own data at no charge and help shape the version with memory
 
 ## Blog
