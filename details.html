@@ -783,6 +783,7 @@ html{scroll-padding-top:var(--hh)}
 
 /* Slimmer "What it reads" section */
 .hiw-card{grid-template-columns:minmax(0,1fr) minmax(0,380px);padding:32px 36px;align-items:center}
+@media(min-width:1001px){.hiw-card > div:first-child{padding-top:64px}}
 .hiw-diagram{max-width:380px;justify-self:end;width:100%}
 @media(max-width:1000px){.hiw-card{grid-template-columns:1fr}.hiw-diagram{justify-self:center}}
 
@@ -978,7 +979,7 @@ html{scroll-padding-top:var(--hh)}
   <div class="wrap">
     <span class="logo" role="img" aria-label="Intuifi"></span>
     <div class="foot-meta">
-      <span>© 2026 Intuifi · <a class="foot-link" href="/details">More detail</a> · <a class="foot-link" href="/guide">Guide</a> · <a class="foot-link" href="/blogs">Blog</a></span>
+      <span>© 2026 Intuifi</span>
       <span>Intuifi is independent and not affiliated with Anthropic, OpenAI or Microsoft.</span>
     </div>
   </div>
