@@ -784,6 +784,16 @@ html{scroll-padding-top:var(--hh)}
 /* Slimmer "What it reads" section */
 .hiw-card{grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:56px;padding:28px 36px 28px 44px;align-items:stretch}
 .hiw-diagram{max-width:440px;justify-self:end;width:100%;align-self:start}
+/* Bands: each point and its part of the diagram share one faint box */
+@media(min-width:1001px){
+  .hiw-card{background:transparent;border:0;padding:0;position:relative}
+  .hiw-card > div:first-child{align-items:stretch !important}
+  .hiw-card > div:first-child > .hiw-s{position:relative;justify-content:center;padding:0 0 0 36px !important}
+  .hiw-card .hiw-s > *{position:relative;z-index:1}
+  .hiw-card .hiw-s::before{content:"";position:absolute;z-index:0;top:8px;bottom:8px;left:0;right:calc(-56px - 440px);background:#f4f8f7;border:1px solid #dfe9e7;border-radius:22px}
+  .hiw-diagram{position:relative;z-index:1}
+  .hiw-frame{display:none}
+}
 /* Each point lines up with the part of the diagram it describes: assistant, tools, snapshot */
 @media(min-width:1001px){.hiw-card > div:first-child{display:grid !important;grid-template-rows:repeat(3,1fr);align-items:center}.hiw-card .hiw-s{padding:0 !important}.hiw-card .hiw-s .body{max-width:440px}}
 @media(max-width:1000px){.hiw-card{grid-template-columns:1fr}.hiw-diagram{justify-self:center}}
