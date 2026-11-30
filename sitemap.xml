@@ -56,10 +56,4 @@
        <changefreq>weekly</changefreq>
        <priority>0.8000</priority>
   </url>
-  <url>
-       <loc>https://intuifi.io/analysing-customer-feedback</loc>
-       <lastmod>2026-11-30T00:00:00+00:00</lastmod>
-       <changefreq>monthly</changefreq>
-       <priority>0.8000</priority>
-  </url>
 </urlset>

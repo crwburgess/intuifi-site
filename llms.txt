@@ -20,7 +20,6 @@ Key facts:
 
 - [Homepage](https://intuifi.io/): what Intuifi does, who it's for, the free snapshot and common questions about analysing customer feedback, support tickets and backlogs
 - [How Intuifi works](https://intuifi.io/details): the snapshot step by step, the full prompt and the full FAQ on cost, data handling and accuracy
-- [How to analyse customer feedback across your teams](https://intuifi.io/analysing-customer-feedback): a short guide to bringing together what customers tell support, sales and product, with advice for founders and leaders, product and delivery
 - [Become a design partner](https://intuifi.io/register): get the full report on your own data at no charge and help shape the version with memory
 
 ## Blog

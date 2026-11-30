@@ -2,11 +2,6 @@
   publish = "."
 
 [[redirects]]
-  from = "/guide"
-  to = "/analysing-customer-feedback"
-  status = 301
-
-[[redirects]]
   from = "/reports/test/report-data.html"
   to = "/.netlify/functions/report-data"
   status = 200
