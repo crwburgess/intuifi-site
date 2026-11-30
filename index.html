@@ -29,7 +29,7 @@
       "name": "How do you analyse customer feedback?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Start by bringing it together: support tickets, sales notes, survey responses and the backlog. Read all of it, group what keeps coming up into themes in your customers' words, then count how often each one appears and how many accounts it affects. The hard part is doing it honestly, with every finding linked back to what was actually said, so the team can check it rather than argue about it. Intuifi's free snapshot does this inside your own Claude account."
+        "text": "Start by bringing it together: support tickets, sales notes, survey responses and the backlog. Read all of it, group what keeps coming up into themes in your customers' words, then count how often each one appears and how many accounts it affects. The hard part is doing it honestly, with every finding linked back to what was actually said, so the team can check it rather than argue about it. Intuifi's free snapshot does this inside the AI assistant you already use."
       }
     },
     {
@@ -523,9 +523,11 @@ html{scroll-padding-top:var(--hh)}
 .try-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
 .try-actions .pill-btn{white-space:nowrap}
 .try-actions .pill-btn{height:58px;padding:0 30px;font-size:18px}
+.try-row{display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px}
+.try-note{margin:0;max-width:440px;font-size:17px;line-height:1.5;color:var(--ink-mid)}
 .try-status{margin:-6px 0 0;min-height:1.4em;font-size:15px;color:var(--ink-mid)}
 .try-status:empty{min-height:0;margin:-18px 0 0}
-@media (max-width:640px){.try-one{padding:28px 20px;align-items:stretch}.try-actions{flex-wrap:nowrap;gap:10px;width:100%}.try-actions .pill-btn{flex:1 1 0;min-width:0;height:52px;padding:0 12px;font-size:15px;gap:8px}}
+@media (max-width:640px){.try-one{padding:28px 20px;align-items:stretch}.try-row{width:100%}.try-note{max-width:none;font-size:15px}.try-actions{flex-wrap:nowrap;gap:10px;width:100%}.try-actions .pill-btn{flex:1 1 0;min-width:0;height:52px;padding:0 12px;font-size:15px;gap:8px}}
 .try-card{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);background:#fff;border:1px solid var(--line);border-radius:24px;overflow:hidden;box-shadow:0 12px 30px rgba(15,46,42,.06)}
 .try-steps{padding:40px 44px;display:flex;flex-direction:column}
 .tstep{display:flex;flex-direction:column;gap:16px}
@@ -814,7 +816,6 @@ html{scroll-padding-top:var(--hh)}
   <div class="tex tex-dark"></div>
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <span class="works-with works-with--hero">Works with Claude</span>
       <h1>The wrong feature costs months. Checking takes five minutes.</h1>
       <p class="hero-sub">Intuifi reads your support tickets, sales notes and backlog, giving you a snapshot of what keeps coming up, how big each thing is and what's already being done about it, with the evidence behind every finding.</p>
       <div class="hero-ctas">
@@ -945,15 +946,18 @@ html{scroll-padding-top:var(--hh)}
   <div class="tex tex-light"></div>
   <div class="wrap try">
     <div class="try-head" id="early-access">
-      <div class="try-titlerow"><h2 class="h2">Try Intuifi</h2><span class="ww-badge">Works with Claude</span></div>
+      <div class="try-titlerow"><h2 class="h2">Try Intuifi</h2></div>
       <p class="try-intro">It asks about your business first, then works through your tickets, notes and backlog with you step by step, so you can see how it reaches each finding.</p>
     </div>
 
     <div class="try-card">
       <div class="try-one">
+        <div class="try-row">
         <div class="try-actions">
           <button type="button" class="pill-btn pill-btn--teal copy-main" id="copy-btn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"></rect><path d="M5 15V5a2 2 0 0 1 2-2h10"></path></svg><span>Copy prompt</span></button>
           <a class="pill-btn pill-btn--outline" href="/details" data-goatcounter-click="find-out-more-try" data-goatcounter-title="Find out more (Try it free)">Find out more</a>
+        </div>
+        <p class="try-note">Free. Paste it into the AI assistant you already use.</p>
         </div>
         <p class="try-status" id="copy-status" aria-live="polite"></p>
       </div>
@@ -999,7 +1003,7 @@ html{scroll-padding-top:var(--hh)}
     </div>
     <div>
       <div class="faq-panel active">
-        <details open><summary>How do you analyse customer feedback?</summary><div class="panel"><p>Start by bringing it together: support tickets, sales notes, survey responses and the backlog. Read all of it, group what keeps coming up into themes in your customers' words, then count how often each one appears and how many accounts it affects.</p><p>The hard part is doing it honestly, with every finding linked back to what was actually said, so the team can check it rather than argue about it. Intuifi's free snapshot does this inside your own Claude account.</p></div></details>
+        <details open><summary>How do you analyse customer feedback?</summary><div class="panel"><p>Start by bringing it together: support tickets, sales notes, survey responses and the backlog. Read all of it, group what keeps coming up into themes in your customers' words, then count how often each one appears and how many accounts it affects.</p><p>The hard part is doing it honestly, with every finding linked back to what was actually said, so the team can check it rather than argue about it. Intuifi's free snapshot does this inside the AI assistant you already use.</p></div></details>
         <details><summary>How do you get insights from support tickets?</summary><div class="panel"><p>Read them alongside what your other teams hear. The same problem often shows up as "import errors" in support and "too hard to get started" in sales, and neither team sees the whole of it.</p><p>Intuifi reads tickets, sales notes and the backlog together, counts each theme by team and account, and shows which ones nobody is working on yet.</p></div></details>
         <details><summary>How do you prioritise feature requests from customers?</summary><div class="panel"><p>Count who is asking, not just how often: ten requests from one customer are not ten customers. Then check what is already being done about each one, and how long it has been waiting.</p><p>Intuifi shows each theme with the number of accounts behind it, whether it is growing, and any work already under way, so priorities rest on evidence rather than on whoever asked last, or loudest.</p></div></details>
         <details><summary>Do I need to tag my tickets first?</summary><div class="panel"><p>No. Tagging takes time, falls out of date, and misses the same problem described in different words by different teams.</p><p>Intuifi finds the themes itself, across all your sources, and shows them to you to check before it counts anything.</p></div></details>
@@ -1219,7 +1223,7 @@ if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitAll);
       var btn = this, label = btn.querySelector('span'), t = prompts[current];
       if (!t) return;
       copyText(t).then(function(){
-        btn.classList.add('is-copied'); label.textContent = 'Copied'; el('copy-status').textContent = 'Copied. Paste it into Claude to start.';
+        btn.classList.add('is-copied'); label.textContent = 'Copied'; el('copy-status').textContent = 'Copied. Paste it into your AI assistant to start.';
         clearTimeout(copyTimer);
         copyTimer = setTimeout(function(){ btn.classList.remove('is-copied'); label.textContent = 'Copy prompt'; el('copy-status').textContent = ''; }, 2000);
       }).catch(function(){

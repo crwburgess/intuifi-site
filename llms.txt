@@ -6,7 +6,7 @@ Intuifi is built and run by Chris Burgess, a product leader based in Ireland. It
 
 Key facts:
 
-- The free snapshot is a copy and paste prompt. It runs in Claude today. Versions for ChatGPT and Microsoft 365 Copilot will follow once they've passed testing.
+- The free snapshot is a copy and paste prompt. It runs in the AI assistant you already use, and works best in Claude.
 - It reads whatever the assistant can reach: connected tools such as Google Drive, Gmail, Slack, Jira or Notion, or exports from Zendesk, Intercom, Salesforce, HubSpot or a spreadsheet.
 - It asks the user to confirm the sources and themes before counting anything. Counts are calculated with code, not estimated, and every finding links to the original item.
 - Data stays in the user's own assistant account and nothing is sent to Intuifi. Names, email addresses and phone numbers are removed from excerpts.
