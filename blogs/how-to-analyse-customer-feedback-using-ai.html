@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to Analyse Customer Feedback Using AI | Intuifi Blog</title>
+  <meta name="description" content="Learn how to analyse customer feedback using AI, connect findings across departments and check the evidence. Try the free Intuifi prompt with your own data.">
+  <link rel="canonical" href="https://intuifi.io/blogs/how-to-analyse-customer-feedback-using-ai">
+  <meta property="og:title" content="How to Analyse Customer Feedback Using AI | Intuifi Blog">
+  <meta property="og:description" content="Learn how to analyse customer feedback using AI, connect findings across departments and check the evidence. Try the free Intuifi prompt with your own data.">
+  <meta property="og:image" content="https://intuifi.io/assets/intuifi-og-image.png">
+  <meta property="og:url" content="https://intuifi.io/blogs/how-to-analyse-customer-feedback-using-ai">
+  <meta property="og:type" content="article">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How to Analyse Customer Feedback Using AI | Intuifi Blog">
+  <meta name="twitter:description" content="Learn how to analyse customer feedback using AI, connect findings across departments and check the evidence. Try the free Intuifi prompt with your own data.">
+  <meta name="twitter:image" content="https://intuifi.io/assets/intuifi-og-image.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="https://intuifi.io/assets/intuifi-icon.png">
+  <link rel="apple-touch-icon" href="https://intuifi.io/assets/intuifi-icon.png">
+  <meta name="theme-color" content="#0f625c">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "How to Analyse Customer Feedback Using AI",
+    "description": "Learn how to analyse customer feedback using AI, connect findings across departments and check the evidence. Try the free Intuifi prompt with your own data.",
+    "datePublished": "2026-12-02",
+    "author": {
+      "@type": "Person",
+      "name": "Chris Burgess"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Intuifi",
+      "url": "https://intuifi.io"
+    },
+    "mainEntityOfPage": "https://intuifi.io/blogs/how-to-analyse-customer-feedback-using-ai"
+  }
+  </script>
+
+  <style>
+    :root{
+      --brand:#0f625c;
+      --brand-light:#e6efee;
+      --text:#111111;
+      --muted:#5a5f66;
+      --border:#e7eaee;
+      --bg-grey:#f6f8f9;
+      --container:720px;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;font-family:Roboto,system-ui,-apple-system,Segoe UI,Arial,sans-serif;color:var(--text);background:#fff;line-height:1.6;}
+    .inner{max-width:var(--container);margin:0 auto;padding:0 20px;}
+    a{color:var(--brand);}
+
+    .site-header{background:#fff;border-bottom:1px solid var(--border);padding:16px 20px;}
+    .site-header .inner{max-width:1000px;display:flex;align-items:center;justify-content:center;}
+    .logo{display:block;width:140px;height:auto;}
+
+    .back-link{display:inline-block;margin:24px 0 0;font-size:14px;font-weight:600;text-decoration:none;color:var(--muted);}
+    .back-link:hover{color:var(--brand);}
+
+    article{padding:16px 0 48px;}
+    .post-date{font-size:12px;font-weight:700;color:var(--brand);text-transform:uppercase;letter-spacing:.4px;margin:24px 0 8px;}
+    h1.post-title{font-size:clamp(28px,4vw,38px);line-height:1.2;margin:0 0 24px;}
+    article h2{font-size:22px;margin:36px 0 12px;}
+    article p{font-size:16px;color:var(--text);margin:0 0 18px;}
+    article ul, article ol{font-size:16px;color:var(--text);padding-left:22px;}
+    article li{margin-bottom:8px;}
+
+    .cta-band{background:var(--brand);border-radius:20px;padding:32px;text-align:center;margin-top:32px;}
+    .cta-band h3{color:#fff;margin:0 0 8px;font-size:20px;}
+    .cta-band p{color:rgba(255,255,255,0.85);margin:0 0 18px;font-size:15px;}
+    .cta-band a.btn{display:inline-block;background:#fff;color:var(--brand);border-radius:24px;padding:12px 22px;font-weight:700;text-decoration:none;font-size:15px;}
+
+    .site-footer{background:var(--brand);padding:20px;text-align:center;margin-top:0;}
+    .site-footer p{margin:0;font-size:13px;color:rgba(255,255,255,0.7);}
+  </style>
+<style>
+/* Site menu (shared with the main pages) */
+.ix-header{background:#0b3b37;position:sticky;top:0;z-index:50;font-family:Roboto,'Helvetica Neue',Arial,sans-serif}
+.ix-wrap{max-width:1088px;margin:0 auto;padding:0 24px;height:84px;display:flex;align-items:center;justify-content:space-between;gap:16px;position:relative}
+.ix-logo{height:41px;width:auto;display:block}
+.ix-nav{display:flex;align-items:center;gap:28px}
+.ix-links{display:flex;align-items:center;gap:28px}
+.ix-links a{font-size:15px;font-weight:500;color:#cfe7e2;text-decoration:none;white-space:nowrap}
+.ix-links a:hover,.ix-links a[aria-current="page"]{color:#fff}
+.ix-cta{display:inline-flex;align-items:center;height:44px;padding:0 20px;border-radius:999px;background:#fff;color:#0b3b37;font-size:15px;font-weight:700;text-decoration:none;white-space:nowrap}
+.ix-toggle{display:none;width:40px;height:40px;border:1px solid rgba(255,255,255,.28);border-radius:10px;background:transparent;color:#fff;cursor:pointer;align-items:center;justify-content:center}
+@media(max-width:860px){
+  .ix-wrap{height:64px}.ix-logo{height:32px}.ix-nav{gap:10px}.ix-cta{height:38px;padding:0 14px;font-size:13px}
+  .ix-toggle{display:inline-flex}
+  .ix-links{display:none;position:absolute;left:0;right:0;top:100%;background:#0b3b37;flex-direction:column;align-items:flex-start;gap:0;padding:8px 24px 20px;border-top:1px solid rgba(255,255,255,.12)}
+  .ix-header.menu-open .ix-links{display:flex}
+  .ix-links a{display:block;width:100%;padding:14px 0;font-size:17px;border-bottom:1px solid rgba(255,255,255,.08)}
+}
+</style>
+</head>
+<body>
+
+  <header class="ix-header">
+  <div class="ix-wrap">
+    <a href="/" aria-label="Intuifi home"><img class="ix-logo" src="/assets/logo.svg" alt="Intuifi"></a>
+    <nav class="ix-nav" aria-label="Main">
+      <div class="ix-links" id="site-menu"><a href="/details">How it works</a><a href="/blogs" aria-current="page">What I've learned</a></div>
+      <a class="ix-cta" href="/?ref=blog#early-access">Try it free</a>
+      <button type="button" class="ix-toggle" aria-label="Menu" aria-expanded="false" aria-controls="site-menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </nav>
+  </div>
+</header>
+
+  <div class="inner">
+    <a class="back-link" href="/blogs">&larr; All posts</a>
+
+    <article>
+      <h1 class="post-title">How to Analyse Customer Feedback Using AI</h1>
+
+      <p>When a business is small, the people building the product are often the same people talking to customers. As the business grows, Sales, Support and Engineering become separate teams, each collecting information about customers in different ways.</p>
+<p>A customer might tell someone in Sales that they're worried about how difficult it'll be to move their data into the product. Another customer might raise a support ticket because they're struggling to import a spreadsheet. Engineering might already have several tickets relating to the import process.</p>
+<p>Each team is aware of part of the problem, but who in the business is putting these things together?</p>
+<p>When I <a href="/blogs/28-interviews-were-just-the-start">interviewed 28 technology leaders</a> to see whether this was a problem beyond the companies I'd worked with, one of the things that kept coming up was how difficult it was to connect what customers were saying across different departments. I wanted to see whether AI could help with this.</p>
+<h2>Start with the information you've already collected</h2>
+<p>We tend to think about customer feedback as something we deliberately collect through surveys, interviews and customer feedback forms. But customers tell us things about our products almost every time they interact with someone in the business.</p>
+<p>Support tickets tell us where customers are getting stuck. Sales notes might explain why someone decided against buying the product. The engineering backlog might contain requests from customers who've been waiting months for something to be addressed.</p>
+<p>I'd start by bringing together a few months of this information. You don't need to move everyone onto the same system. Exporting the information from the systems your teams already use is enough to start exploring it.</p>
+<p>Before sharing it with AI, check that your business permits this use of customer data and remove any sensitive information that isn't needed for the analysis.</p>
+<h2>Explain your business to AI</h2>
+<p>Imagine giving a new colleague 500 support tickets and asking them to tell you what your biggest customer problems are, without explaining what your product does or who uses it.</p>
+<p>They'd probably come back with something, but they might not understand the significance of what they're reading.</p>
+<p>It's worth spending some time explaining your business to AI before asking it to analyse anything. What does your product do? Who uses it? What are your customers trying to achieve? Are there terms people use within your business that might mean something different elsewhere?</p>
+<p>The answers to these questions may change how AI interprets the feedback.</p>
+<h2>Understand what customers are asking for</h2>
+<p>Something I've found useful when reviewing customer feedback is to separate what people ask us to build from what they're trying to achieve.</p>
+<p>Imagine three requests sitting in a product backlog:</p>
+<ul><li>Add the ability to export reports to Excel.</li><li>Allow reports to be sent by email.</li><li>Let people view reports without creating an account.</li></ul>
+<p>We could treat these as three separate features, but they might all be attempts to solve the same problem. Customers need to share information with people who don't use the product.</p>
+<p>If that's the case, there might be a better way of solving the problem than building all three features.</p>
+<p>AI can help us find these connections, particularly when requests are spread across hundreds of tickets and conversations. But we need to see what the customers actually said before deciding whether the connection is justified.</p>
+<h2>Agree what you're counting before counting it</h2>
+<p>One of the difficulties with using AI to analyse customer feedback is knowing whether the numbers it gives us are correct.</p>
+<p>If AI tells me that 46 customers have experienced a particular problem, I want to know which 46 customers and what they said. I also want to know whether it's counted the same customer more than once because they raised the problem with both Sales and Support.</p>
+<p>There's another problem here. Before counting anything, we need to agree what constitutes an occurrence of that problem. Two people might reasonably interpret the same piece of feedback differently.</p>
+<p>I'd ask AI to read the feedback, identify recurring problems and show me how it's grouped them. Once I'm happy with those groupings, I'd use code to calculate the numbers from the underlying records rather than ask AI to estimate them.</p>
+<p>That way, when someone questions a finding in a meeting, we have something to go back to.</p>
+<h2>Find out what's already being done</h2>
+<p>This is something I think gets overlooked when analysing customer feedback.</p>
+<p>Knowing that customers are struggling with something is useful, but we also need to know whether someone in the business is already doing something about it.</p>
+<p>By including the product and engineering backlog in the analysis, we can start to answer some more useful questions.</p>
+<p>How long have customers been raising this problem? Is there work planned to address it? Has that work started? Are customers still experiencing the problem after something was released to address it?</p>
+<p>I'm particularly interested in the problems that keep appearing in customer conversations but don't appear to be on anyone's list of things to do.</p>
+<h2>How do we know whether the analysis is any good?</h2>
+<p>When I was developing Intuifi, I had an opportunity to test it against a backlog of more than 400 items at a company called Kobai.</p>
+<p>Their Head of Engineering had already spent weeks manually working through the backlog, so there was someone who understood the information well enough to challenge what AI came back with.</p>
+<p>The findings were sufficiently close to her own understanding of the backlog that we moved on to discussing how the approach could be developed further. I've written more about <a href="/blogs/why-i-stopped-telling-people-what-data-to-use">what I learnt from analysing that backlog</a>.</p>
+<p>I'd suggest doing something similar if you're experimenting with AI to analyse your customer feedback. Start with information that someone in your business already knows quite well.</p>
+<p>It's much easier to judge the quality of the analysis when you have someone who can tell you where it's got things wrong.</p>
+<h2>Try it with your own customer feedback</h2>
+<p>I've been developing a prompt that takes you through this process. It asks about your business, works through the information you've collected and gives you an opportunity to check how it's interpreting the feedback before producing its findings.</p>
+<p>I've made it <a href="/details">freely available on Intuifi</a>. You can copy it into the AI assistant your business has approved and try it with your own customer feedback, support tickets or backlog.</p>
+<p>What I'm interested in now is understanding how much further we can take this.</p>
+<p>I'm looking for a few businesses to work with as design partners. I'll run the full Intuifi report on a few months of your business information, at no charge, in return for your feedback.</p>
+<p>If you try the prompt and find yourself wanting it to answer other questions about your business, <a href="/register">I'd be interested in working through those questions with you</a>.</p>
+
+      <div class="cta-band">
+        <h3>See what Intuifi finds in your own data</h3>
+        <p>Every finding links back to the evidence behind it, so you can see the reasoning instead of just trusting the answer. You stay the one deciding what happens next.</p>
+        <a class="btn" href="/#early-access">Try Intuifi</a>
+      </div>
+    </article>
+  </div>
+
+  <footer class="site-footer">
+    <p>© 2026 Intuifi</p>
+  </footer>
+
+  <script data-goatcounter="https://intuifi.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+  <noscript><img src="https://intuifi.goatcounter.com/count?p=/blogs/how-to-analyse-customer-feedback-using-ai" alt="" referrerpolicy="no-referrer-when-downgrade"></noscript>
+
+<script>
+(function(){var h=document.querySelector('.ix-header'),b=h&&h.querySelector('.ix-toggle');if(!b)return;
+b.addEventListener('click',function(){var o=h.classList.toggle('menu-open');b.setAttribute('aria-expanded',o?'true':'false');});})();
+</script>
+</body>
+</html>
