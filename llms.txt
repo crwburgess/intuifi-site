@@ -24,6 +24,9 @@ Key facts:
 
 ## Blog
 
+- [How to Analyse Customer Feedback Using AI](https://intuifi.io/blogs/how-to-analyse-customer-feedback-using-ai): practical steps and example prompts for analysing customer feedback across departments
+- [How to Analyse a Product Backlog Using AI](https://intuifi.io/blogs/how-to-analyse-a-product-backlog-using-ai): practical steps and example prompts for understanding a backlog and checking the evidence
+
 - [28 Interviews Were Just the Start](https://intuifi.io/blogs/28-interviews-were-just-the-start): how Intuifi grew from interviews about scattered customer feedback
 - [Why I Stopped Telling People What Data to Use](https://intuifi.io/blogs/why-i-stopped-telling-people-what-data-to-use): the value showed up working with one very messy source
 - [What I Got Wrong About Leadership Reporting](https://intuifi.io/blogs/what-i-got-wrong-about-leadership-reporting): reporting is an ongoing conversation built on shared evidence, not a straight line to the CEO
