@@ -32,3 +32,10 @@
   [headers.values]
     Content-Type = "text/plain; charset=utf-8"
     X-Robots-Tag = "noindex"
+
+# The shared prompt is an asset, not a search landing page.
+[[headers]]
+  for = "/assets/intuifi-prompt.js"
+  [headers.values]
+    Cache-Control = "no-cache"
+    X-Robots-Tag = "noindex"

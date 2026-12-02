@@ -1,0 +1,23 @@
+/* Practical guide components, using the existing blog colour palette. */
+article .guide-intro{background:var(--bg-grey);border:1px solid var(--border);border-radius:14px;padding:20px;margin:24px 0}
+article .guide-intro h2{margin:0 0 10px;font-size:19px}
+article .guide-intro p:last-child{margin-bottom:0}
+article .guide-prompt{margin:22px 0 26px;background:#f6f8f9;border:1px solid var(--border);border-radius:14px;overflow:hidden}
+.guide-prompt-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;border-bottom:1px solid var(--border);flex-wrap:wrap}
+.guide-prompt-label{font-size:13px;font-weight:700;color:var(--brand)}
+.guide-prompt-text{display:block;width:100%;margin:0;padding:16px;font:inherit;font-size:15px;line-height:1.6;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--text);background:transparent}
+.guide-copy{appearance:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:9px 16px;border:1px solid var(--brand);border-radius:999px;background:#fff;color:var(--brand);font:inherit;font-size:14px;font-weight:700;cursor:pointer}
+.guide-copy:hover{background:var(--brand-light)}
+.guide-copy:focus-visible,.guide-cta a:focus-visible{outline:3px solid #88c7bc;outline-offset:3px}
+.guide-copy[hidden]{display:none}
+.guide-copy-status{font-size:13px;color:var(--muted);padding:0 16px}
+.guide-copy-status:not(:empty){padding-bottom:12px}
+article .guide-cta{text-align:center;background:var(--brand);color:#fff;border-radius:20px;padding:32px 24px;margin-top:36px}
+article .guide-cta h2{color:#fff;font-size:25px;line-height:1.25;margin:0 0 12px}
+article .guide-cta p{color:#fff;margin:0 0 16px}
+article .guide-cta .guide-copy{background:#fff;color:var(--brand);border:0;font-size:16px;padding:12px 24px;min-height:48px}
+article .guide-cta .guide-copy:hover{background:var(--brand-light)}
+article .guide-cta a{color:#fff;text-underline-offset:3px}
+article .guide-cta .guide-caption{font-size:13px;margin:12px 0}
+article .guide-cta .guide-copy-status{color:#fff;padding:0}
+@media(max-width:480px){article .guide-prompt-text{padding:14px}article .guide-cta{padding:26px 18px}.guide-prompt-head{padding:10px 14px}}
