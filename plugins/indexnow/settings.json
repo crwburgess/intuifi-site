@@ -1,0 +1,15 @@
+{
+  "host": "intuifi.io",
+  "key": "613f13704aab69c26f9a895911bf413f",
+  "sitemap": "/sitemap.xml",
+  "initialPaths": [
+    "/",
+    "/details",
+    "/blogs",
+    "/blogs/28-interviews-were-just-the-start",
+    "/blogs/why-i-stopped-telling-people-what-data-to-use",
+    "/blogs/what-i-got-wrong-about-leadership-reporting",
+    "/blogs/what-i-got-wrong-about-executive-visibility",
+    "/blogs/how-to-analyse-customer-feedback-using-ai"
+  ]
+}
