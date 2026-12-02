@@ -1,5 +1,6 @@
 [build]
   publish = "."
+  command = "node --version"
 
 [[redirects]]
   from = "/reports/test/report-data.html"
@@ -15,3 +16,19 @@
   for = "/assets/fonts/*"
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
+
+# Notify IndexNow only after a successful public production deployment.
+[[plugins]]
+  package = "./plugins/indexnow"
+
+[[headers]]
+  for = "/indexnow-state.json"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+    Cache-Control = "no-store"
+
+[[headers]]
+  for = "/613f13704aab69c26f9a895911bf413f.txt"
+  [headers.values]
+    Content-Type = "text/plain; charset=utf-8"
+    X-Robots-Tag = "noindex"
