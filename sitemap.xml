@@ -68,4 +68,10 @@
        <changefreq>monthly</changefreq>
        <priority>0.6000</priority>
   </url>
+  <url>
+       <loc>https://intuifi.io/blogs/why-i-wont-charge-per-seat</loc>
+       <lastmod>2026-12-11T00:00:00+00:00</lastmod>
+       <changefreq>monthly</changefreq>
+       <priority>0.6000</priority>
+  </url>
 </urlset>

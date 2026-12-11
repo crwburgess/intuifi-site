@@ -31,6 +31,7 @@ Key facts:
 - [Why I Stopped Telling People What Data to Use](https://intuifi.io/blogs/why-i-stopped-telling-people-what-data-to-use): the value showed up working with one very messy source
 - [What I Got Wrong About Leadership Reporting](https://intuifi.io/blogs/what-i-got-wrong-about-leadership-reporting): reporting is an ongoing conversation built on shared evidence, not a straight line to the CEO
 - [What I Got Wrong About Executive Visibility](https://intuifi.io/blogs/what-i-got-wrong-about-executive-visibility): what a CEO actually needs to see
+- [Why I Won't Charge Per Seat](https://intuifi.io/blogs/why-i-wont-charge-per-seat): why Intuifi will be priced by the sources a business connects, not the people who read the findings
 
 ## Optional
 
