@@ -24,6 +24,8 @@ Key facts:
 
 ## Blog
 
+- [What a Ticket Count Won't Tell You](https://intuifi.io/blogs/what-a-ticket-count-wont-tell-you): for department heads, four checks to make before reporting ticket numbers to leadership
+- [Every Team's Update Can Be Right and Still Miss the Problem](https://intuifi.io/blogs/every-teams-update-can-be-right): for founders and CEOs, why accurate departmental updates can miss a problem, and what to ask
 - [How to Analyse Customer Feedback Using AI](https://intuifi.io/blogs/how-to-analyse-customer-feedback-using-ai): practical steps and example prompts for analysing customer feedback across departments
 - [How to Analyse a Product Backlog Using AI](https://intuifi.io/blogs/how-to-analyse-a-product-backlog-using-ai): practical steps and example prompts for understanding a backlog and checking the evidence
 
