@@ -4,7 +4,7 @@
 
   <url>
        <loc>https://intuifi.io/</loc>
-       <lastmod>2026-11-29T00:00:00+00:00</lastmod>
+       <lastmod>2026-12-29T00:00:00+00:00</lastmod>
        <changefreq>daily</changefreq>
        <priority>1.0000</priority>
   </url>
@@ -16,7 +16,7 @@
   </url>
   <url>
        <loc>https://intuifi.io/blogs</loc>
-       <lastmod>2026-12-02T00:00:00+00:00</lastmod>
+       <lastmod>2026-12-29T00:00:00+00:00</lastmod>
        <changefreq>weekly</changefreq>
        <priority>0.7000</priority>
   </url>
@@ -71,6 +71,18 @@
   <url>
        <loc>https://intuifi.io/blogs/why-i-wont-charge-per-seat</loc>
        <lastmod>2026-12-11T00:00:00+00:00</lastmod>
+       <changefreq>monthly</changefreq>
+       <priority>0.6000</priority>
+  </url>
+  <url>
+       <loc>https://intuifi.io/blogs/what-a-ticket-count-wont-tell-you</loc>
+       <lastmod>2026-12-29T00:00:00+00:00</lastmod>
+       <changefreq>monthly</changefreq>
+       <priority>0.6000</priority>
+  </url>
+  <url>
+       <loc>https://intuifi.io/blogs/every-teams-update-can-be-right</loc>
+       <lastmod>2026-12-29T00:00:00+00:00</lastmod>
        <changefreq>monthly</changefreq>
        <priority>0.6000</priority>
   </url>
